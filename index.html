@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Najiah ❤️</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icon -->
+    <link rel="icon" href="assets/favicon.ico">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background -->
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+
+    <!-- Floating Hearts -->
+    <div class="hearts"></div>
+
+    <!-- Music -->
+    <audio id="bgMusic" loop>
+        <source src="assets/lagu_ultah.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Main Card -->
+    <div class="container">
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <span class="badge">
+                🎂 16 Juli 2026
+            </span>
+
+            <h1 id="typing"></h1>
+
+            <p class="subtitle">
+                Hari ini adalah hari yang spesial.
+                Semoga setiap langkahmu dipenuhi kebahagiaan,
+                kesehatan, dan semua impianmu bisa tercapai.
+            </p>
+
+            <button id="playMusic">
+                🎵 Putar Musik
+            </button>
+
+            <button id="giftBtn">
+                ❤️ Open Your Gift ❤️
+            </button>
+
+        </section>
+
+        <!-- Letter -->
+        <section id="letter" class="letter hidden">
+
+            <h2>
+                💌 A Letter For You
+            </h2>
+
+            <p id="letterText">
+
+            </p>
+
+        </section>
+
+        <!-- Wish Box -->
+        <section class="wish">
+
+            <h2>
+                🌸 Wish Box
+            </h2>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Nama kamu..."
+            >
+
+            <textarea
+                id="wish"
+                rows="5"
+                placeholder="Tulis ucapan terbaikmu..."
+            ></textarea>
+
+            <button id="sendWish">
+                Kirim Ucapan 💌
+            </button>
+
+            <div id="wishResult"></div>
+
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        <b>Wish you all the best!</b>
+
+    </footer>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
